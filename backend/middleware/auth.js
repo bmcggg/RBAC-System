@@ -25,10 +25,11 @@ async function authenticate(req, res, next) {
   req.permissions = new Set(user.roles.flatMap((r) => r.permissions)); 
   next(); 
 } 
-  
+
 // Phân quyền: endpoint khai báo PERMISSION cần có, không so sánh tên role 
 function requirePermission(...codes) { 
   return (req, res, next) => { 
+
     const missing = codes.filter((c) => !req.permissions.has(c)); 
       if (missing.length) return fail(res, 403, "FORBIDDEN", `Bạn không có quyền thực hiện thao tác này (cần: ${missing.join(", ")}).`); 
           next(); 
