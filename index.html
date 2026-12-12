@@ -1,32 +1,47 @@
+
 <!DOCTYPE html>
 <html lang="vi">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
   <title>Quản lý Người dùng &amp; Phân quyền</title>
 
+  <!-- React -->
   <script src="https://unpkg.com/react@18.3.1/umd/react.development.js"></script>
   <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js"></script>
+
+  <!-- Babel -->
   <script src="https://unpkg.com/@babel/standalone@7.26.4/babel.min.js"></script>
+
+  <!-- Axios -->
   <script src="https://cdn.jsdelivr.net/npm/axios@1.7.9/dist/axios.min.js"></script>
 
+  <!-- CSS -->
   <link rel="stylesheet" href="./css/styles.css" />
 </head>
+
 <body>
   <div id="root"></div>
 
+  <!-- Configuration -->
   <script src="./js/config.js"></script>
+
+  <!-- Utilities -->
   <script type="text/babel" src="./js/utils.js"></script>
 
+  <!-- Components -->
   <script type="text/babel" src="./js/components/common.jsx"></script>
   <script type="text/babel" src="./js/components/users.jsx"></script>
   <script type="text/babel" src="./js/components/roles.jsx"></script>
 
+  <!-- Pages -->
   <script type="text/babel" src="./js/pages/LoginPage.jsx"></script>
   <script type="text/babel" src="./js/pages/UsersPage.jsx"></script>
   <script type="text/babel" src="./js/pages/RolesPage.jsx"></script>
   <script type="text/babel" src="./js/pages/MyProfile.jsx"></script>
 
+  <!-- Main App -->
   <script type="text/babel" src="./js/App.jsx"></script>
 </body>
 </html>
